@@ -134,8 +134,12 @@
                     l: row.city || was.l, d: was.d, e: was.e });
       }
       /* Artists who run their own profile lead their category: they are the
-         active ones. The sort is stable, so staff order holds within each group. */
-      for (const key in live) live[key].sort((a, b) => b.c - a.c);
+         active ones. Among them, those who have put up photos or videos of
+         their work come first of all. So the order is: self-managed with
+         uploads, then self-managed, then everyone else. The sort is stable,
+         so staff order holds within each group. */
+      const rank = p => !p.c ? 0 : ((p.m || []).some(Boolean) || p.s) ? 2 : 1;
+      for (const key in live) live[key].sort((a, b) => rank(b) - rank(a));
       /* SFX crews register as suppliers, so they live in the supplier view,
          but clients look for them under artists */
       try {
