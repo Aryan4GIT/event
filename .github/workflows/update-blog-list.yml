@@ -1,0 +1,55 @@
+# Upload a post to blog/ and this puts it on the Blog page.
+# What it does, and why, is at the top of tools/update-blog-list.py.
+name: Update blog list
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'blog/**'
+      - 'images/blog/**'
+      - 'blog.html'
+      - 'blog-data.js'
+      - 'tools/update-blog-list.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-blog-list
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Update the list and publish it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # if someone uploads while this runs, start again from their version
+          for try in 1 2 3 4 5; do
+            python3 tools/update-blog-list.py
+            git add -A blog images/blog blog.html blog-data.js
+            if git diff --cached --quiet; then
+              echo "The list is already up to date."
+              exit 0
+            fi
+            git commit -qm "Update the blog list"
+            if git push origin HEAD:main; then
+              # a push made by a workflow does not start a Pages build by itself
+              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+              exit 0
+            fi
+            git fetch -q origin main
+            git reset -q --hard origin/main
+          done
+          echo "::error::Could not save the blog list. Run this again from the Actions tab."
+          exit 1
