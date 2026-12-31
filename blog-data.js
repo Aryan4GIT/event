@@ -2,6 +2,96 @@
 // Photos live in images/blog/. blog.html is only a renderer for this.
 window.POSTS = [
  {
+  "s": "hire-mehandi-artist-for-events-and-parties-in-noida-gurgaon-faridabad",
+  "t": "Hire Mehandi Artist for Events and Parties in Noida, Gurgaon and Faridabad",
+  "d": "2026-12-15",
+  "w": "December 15, 2026",
+  "x": "Mehandi is an important part of Indian celebrations and cultural traditions. From weddings and festive occasions to birthday parties, kitty parties, and corporate events, beautiful henna designs add colour, creativity, and a traditional",
+  "i": [
+   "images/blog/hire-mehandi-artist-for-events-and-parties.jpg"
+  ]
+ },
+ {
+  "s": "hire-live-dj-based-band-for-corporate-events-in-noida-gurgaon-faridabad",
+  "t": "Hire Live DJ Based Band for Corporate Events in Noida, Gurgaon and Faridabad",
+  "d": "2026-12-04",
+  "w": "December 4, 2026",
+  "x": "Corporate events are an excellent opportunity for businesses to celebrate achievements, appreciate employees, strengthen professional relationships, and create memorable experiences. Music and entertainment",
+  "i": [
+   "images/blog/hire-live-dj-based-band-for-corporate-events-in-noida-gurgaon-faridabad-1.jpg"
+  ]
+ },
+ {
+  "s": "hire-makeup-artist-for-weddings-in-noida-gurgaon-faridabad",
+  "t": "Hire Makeup Artist for Weddings in Noida, Gurgaon and Faridabad",
+  "d": "2026-12-03",
+  "w": "December 3, 2026",
+  "x": "A wedding is one of the most memorable occasions in life, and looking your best on this special day is every bride's dream. From elegant bridal makeup and glamorous reception looks to engagement makeup and pre-wedding function styling",
+  "i": [
+   "images/blog/hire-makeup-artist-for-weddings-in-noida-gurgaon-faridabad-1.jpg"
+  ]
+ },
+ {
+  "s": "new-year-party-decorators-in-noida",
+  "t": "New Year Party Decorators in Noida",
+  "d": "2026-12-02",
+  "w": "December 2, 2026",
+  "x": "New Year is the perfect time to celebrate new beginnings, create beautiful memories, and enjoy special moments with family, friends, and colleagues. From glamorous house parties to grand corporate celebrations",
+  "i": [
+   "images/blog/new-year-party-decorators-in-noida-1.jpg"
+  ]
+ },
+ {
+  "s": "best-wedding-decorators-in-udaipur-jaipur-jodhpur",
+  "t": "Best Wedding Decorators in Udaipur, Jaipur and Jodhpur",
+  "d": "2026-12-01",
+  "w": "December 1, 2026",
+  "x": "A wedding is one of the most special occasions in life, and beautiful decorations make the celebration even more memorable. From royal wedding themes and elegant floral arrangements to grand mandap decorations and luxurious stage setups",
+  "i": [
+   "images/blog/best-wedding-decorators-in-udaipur-jaipur-jodhpur-1.jpg"
+  ]
+ },
+ {
+  "s": "hire-live-singer-band-for-corporate-events-in-noida-gurgaon-faridabad",
+  "t": "Hire Live Singer Band for Corporate Events in Noida, Gurgaon and Faridabad",
+  "d": "2026-12-01",
+  "w": "December 1, 2026",
+  "x": "Corporate events are an excellent opportunity for businesses to celebrate achievements, appreciate employees, strengthen professional relationships, and create memorable experiences. Music and entertainment play an important role",
+  "i": [
+   "images/blog/hire-live-singer-band-for-corporate-events.jpg"
+  ]
+ },
+ {
+  "s": "best-wedding-decorators-in-faridabad",
+  "t": "Best Wedding Decorators in Faridabad",
+  "d": "2026-11-30",
+  "w": "November 30, 2026",
+  "x": "A wedding is one of the most beautiful and memorable occasions in life. It is a celebration of love, happiness, family, and togetherness. From traditional wedding ceremonies to grand receptions",
+  "i": [
+   "images/blog/best-wedding-decorators-in-faridabad-1.jpg"
+  ]
+ },
+ {
+  "s": "best-corporate-event-planners-in-faridabad",
+  "t": "Best Corporate Event Planners in Faridabad",
+  "d": "2026-11-29",
+  "w": "November 29, 2026",
+  "x": "Corporate events play an important role in building business relationships, strengthening brand identity, celebrating achievements, and improving employee engagement. From business conferences and product launches",
+  "i": [
+   "images/blog/best-corporate-event-planners-in-faridabad-1.jpg"
+  ]
+ },
+ {
+  "s": "best-corporate-event-planners-in-noida",
+  "t": "Best Corporate Event Planners in Noida",
+  "d": "2026-11-29",
+  "w": "November 29, 2026",
+  "x": "Corporate events are an important part of building business relationships, promoting brands, celebrating achievements, and engaging employees. From conferences and product launches to annual celebrations and corporate parties",
+  "i": [
+   "images/blog/best-corporate-event-planners-in-noida-1.jpg"
+  ]
+ },
+ {
   "s": "best-wedding-decorators-in-gurgaon",
   "t": "Best Wedding Decorators in Gurgaon",
   "d": "2026-11-25",
